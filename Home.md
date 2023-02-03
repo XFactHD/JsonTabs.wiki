@@ -1,4 +1,4 @@
-This is the documentation of the directory and file structure used by the JsonTabs to add custom data-driven creative mode tabs.
+This is the documentation of the directory and file structure used by the JsonTabs mod to add custom data-driven creative mode tabs.
 
 # Directory structure
 
