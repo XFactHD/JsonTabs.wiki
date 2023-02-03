@@ -67,7 +67,7 @@ The syntaxt of the NBT data is equivalent to the syntax used in commands.
 
 ## Color values
 
-Color values can be represented as an integer literal (`255`) or a stringified decimal (`"255"`), hexadecimal (`0xFF`) or octal `(0377)` integer.
+Color values can be represented as an integer literal (`255`) or a stringified decimal (`"255"`), hexadecimal (`"0xFF"`) or octal (`"0377"`) integer.
 
 ## Vanilla tabs
 
